@@ -41,6 +41,15 @@
 - [ ] Task 6 – Add input validation (express-validator or Joi) + error handling middleware
 - [ ] Task 7 – Commit all changes to GitHub & write basic backend README
 
+### Part 5 – First Backend Deployment (deploy early)
+- [ ] Mon – Add central config module that validates env variables at startup (fail fast)
+- [ ] Tue – Verify `.env` was never committed to git history
+- [ ] Wed – Set up MongoDB Atlas (free M0 cluster) & switch dev to Atlas
+- [ ] Thu – Deploy backend to Render (free tier), configure env variables there
+- [ ] Fri – Test deployed routes with Postman
+- [ ] Sat – Commit deployment configs & update README with backend URL
+- [ ] Sun – Write down every deployment issue you hit & how you fixed it
+
 ---
 
 ## Phase 2 – Frontend Foundations
@@ -125,6 +134,7 @@
 
 ## Phase 4 – Deployment & Advanced Features
 
+<<<<<<< HEAD
 ### Part 1 – Backend Deployment
 - [ ] Task 1 – Learn deployment basics (Render recommended)
 - [ ] Task 2 – Configure backend env variables for production
@@ -133,6 +143,16 @@
 - [ ] Task 5 – Fix deployment bugs
 - [ ] Task 6 – Commit deployment configs
 - [ ] Task 7 – Update README with backend URL
+=======
+### Part 1 – Backend Production Hardening
+- [ ] Mon – Add security headers with `helmet`; lock CORS to the deployed frontend origin only
+- [ ] Tue – Add rate limiting (especially on `/users/login` & `/users/signup`)
+- [ ] Wed – Production error responses: hide stack traces & internal messages when `NODE_ENV=production`
+- [ ] Thu – Add request logging (e.g. `morgan`) & review what gets logged (no passwords/tokens)
+- [ ] Fri – Add a `/health` endpoint; review env variables & rotate any weak secrets
+- [ ] Sat – Commit hardening changes & redeploy backend
+- [ ] Sun – Re-test all deployed routes with Postman & update README
+>>>>>>> 9314671 (Modify progress-tracker)
 
 ### Part 2 – Frontend Deployment
 - [ ] Task 1 – Learn frontend deployment (Netlify or Vercel)
