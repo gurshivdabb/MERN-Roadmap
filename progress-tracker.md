@@ -42,13 +42,13 @@
 - [ ] Task 7 – Commit all changes to GitHub & write basic backend README
 
 ### Part 5 – First Backend Deployment (deploy early)
-- [ ] Mon – Add central config module that validates env variables at startup (fail fast)
-- [ ] Tue – Verify `.env` was never committed to git history
-- [ ] Wed – Set up MongoDB Atlas (free M0 cluster) & switch dev to Atlas
-- [ ] Thu – Deploy backend to Render (free tier), configure env variables there
-- [ ] Fri – Test deployed routes with Postman
-- [ ] Sat – Commit deployment configs & update README with backend URL
-- [ ] Sun – Write down every deployment issue you hit & how you fixed it
+- [ ] Task 1 – Add central config module that validates env variables at startup (fail fast)
+- [ ] Task 2 – Verify `.env` was never committed to git history
+- [ ] Task 3 – Set up MongoDB Atlas (free M0 cluster) & switch dev to Atlas
+- [ ] Task 4 – Deploy backend to Render (free tier), configure env variables there
+- [ ] Task 5 – Test deployed routes with Postman
+- [ ] Task 6 – Commit deployment configs & update README with backend URL
+- [ ] Task 7 – Write down every deployment issue you hit & how you fixed it
 
 ---
 
@@ -134,25 +134,14 @@
 
 ## Phase 4 – Deployment & Advanced Features
 
-<<<<<<< HEAD
-### Part 1 – Backend Deployment
-- [ ] Task 1 – Learn deployment basics (Render recommended)
-- [ ] Task 2 – Configure backend env variables for production
-- [ ] Task 3 – Deploy backend to Render
-- [ ] Task 4 – Test all deployed backend routes with Postman
-- [ ] Task 5 – Fix deployment bugs
-- [ ] Task 6 – Commit deployment configs
-- [ ] Task 7 – Update README with backend URL
-=======
 ### Part 1 – Backend Production Hardening
-- [ ] Mon – Add security headers with `helmet`; lock CORS to the deployed frontend origin only
-- [ ] Tue – Add rate limiting (especially on `/users/login` & `/users/signup`)
-- [ ] Wed – Production error responses: hide stack traces & internal messages when `NODE_ENV=production`
-- [ ] Thu – Add request logging (e.g. `morgan`) & review what gets logged (no passwords/tokens)
-- [ ] Fri – Add a `/health` endpoint; review env variables & rotate any weak secrets
-- [ ] Sat – Commit hardening changes & redeploy backend
-- [ ] Sun – Re-test all deployed routes with Postman & update README
->>>>>>> 9314671 (Modify progress-tracker)
+- [ ] Task 1 – Add security headers with `helmet`; lock CORS to the deployed frontend origin only
+- [ ] Task 2 – Add rate limiting (especially on `/users/login` & `/users/signup`)
+- [ ] Task 3 – Production error responses: hide stack traces & internal messages when `NODE_ENV=production`
+- [ ] Task 4 – Add request logging (e.g. `morgan`) & review what gets logged (no passwords/tokens)
+- [ ] Task 5 – Add a `/health` endpoint; review env variables & rotate any weak secrets
+- [ ] Task 6 – Commit hardening changes & redeploy backend
+- [ ] Task 7 – Re-test all deployed routes with Postman & update README
 
 ### Part 2 – Frontend Deployment
 - [ ] Task 1 – Learn frontend deployment (Netlify or Vercel)
@@ -167,10 +156,11 @@
 - [ ] Task 1 – Learn Google Maps API basics / Cloudinary for image upload
 - [ ] Task 2 – Add location to experiences
 - [ ] Task 3 – Add image upload
-- [ ] Task 4 – Test optional features
-- [ ] Task 5 – Polish optional features
-- [ ] Task 6 – Commit optional features
-- [ ] Task 7 – Update README with screenshots
+- [ ] Task 4 – Document the API with OpenAPI (`openapi.yaml`) & serve Swagger UI at `/api-docs`
+- [ ] Task 5 – Test optional features
+- [ ] Task 6 – Polish optional features
+- [ ] Task 7 – Commit optional features
+- [ ] Task 8 – Update README with screenshots & API docs link
 
 ### Part 4 – Demo Preparation
 - [ ] Task 1 – Plan demo script & key features to highlight
