@@ -31,17 +31,6 @@ app.use('/experiences', experienceRouter);
 
 app.get('/', (req, res) => res.send('Hello World!'));
 
-// TEMP test routes
-app.get('/test/app-error', (req, res) => {
-    throw new AppError('Test app error', 400);
-});
-app.get('/test/plain-error', (req, res) => {
-    throw new Error('Plain error');
-});
-app.get('/test/async-error', async (req, res) => {
-    throw new AppError('Async error', 403);
-});
-
 // Error handler
 app.use(errorHandler);
 
