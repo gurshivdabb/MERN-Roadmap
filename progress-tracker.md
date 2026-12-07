@@ -41,14 +41,24 @@
 - [ ] Task 6 – Add input validation (express-validator or Joi) + error handling middleware
 - [ ] Task 7 – Commit all changes to GitHub & write basic backend README
 
-### Part 5 – First Backend Deployment (deploy early)
+### Part 5 – Testing & CI
+- [ ] Task 1 – Split `server.js` into `app.js` (builds the Express app) & `server.js` (connects DB & listens)
+- [ ] Task 2 – Learn testing basics (unit vs integration); install Vitest & Supertest; set up a separate test database
+- [ ] Task 3 – Write integration tests for user routes (signup, login, protected routes)
+- [ ] Task 4 – Write integration tests for experience routes + unit tests for `errorHandler`
+- [ ] Task 5 – Add ESLint (& Prettier) to the backend; fix lint errors
+- [ ] Task 6 – Add GitHub Actions CI workflow: run lint & tests on every push & pull request
+- [ ] Task 7 – Practise the feature-branch + pull-request flow & watch CI run on the PR
+
+### Part 6 – First Backend Deployment + CD (deploy early)
 - [ ] Task 1 – Add central config module that validates env variables at startup (fail fast)
 - [ ] Task 2 – Verify `.env` was never committed to git history
 - [ ] Task 3 – Set up MongoDB Atlas (free M0 cluster) & switch dev to Atlas
 - [ ] Task 4 – Deploy backend to Render (free tier), configure env variables there
-- [ ] Task 5 – Test deployed routes with Postman
-- [ ] Task 6 – Commit deployment configs & update README with backend URL
-- [ ] Task 7 – Write down every deployment issue you hit & how you fixed it
+- [ ] Task 5 – Set up CD: Render auto-deploys from GitHub only after CI checks pass
+- [ ] Task 6 – Test deployed routes with Postman
+- [ ] Task 7 – Commit deployment configs & update README with backend URL
+- [ ] Task 8 – Write down every deployment issue you hit & how you fixed it
 
 ---
 
@@ -122,7 +132,7 @@
 - [ ] Task 7 – Update README with screenshots
 
 ### Part 4 – Testing & UI Polish
-- [ ] Task 1 – Learn Jest & Supertest basics; write tests for key backend routes
+- [ ] Task 1 – Learn React Testing Library (with Vitest); write frontend component tests & extend backend tests for likes/comments/badges
 - [ ] Task 2 – Fix any bugs revealed by tests
 - [ ] Task 3 – UI polish & consistency pass
 - [ ] Task 4 – Test all features & responsiveness on mobile
