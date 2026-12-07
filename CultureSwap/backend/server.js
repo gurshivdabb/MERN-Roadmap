@@ -9,7 +9,7 @@ import express from 'express';
 import connectDB from './db/connect.js';
 import dotenv from 'dotenv';
 import { errorHandler } from './middleware/errorHandler.js';
-import AppError from './utils/AppError.js';
+import { notFound } from './middleware/notFound.js';
 
 import userRouter from './routes/userRoutes.js';
 import experienceRouter from './routes/experienceRoutes.js';
@@ -31,6 +31,8 @@ app.use('/experiences', experienceRouter);
 
 app.get('/', (req, res) => res.send('Hello World!'));
 
+// 404 handler
+app.use(notFound);
 // Error handler
 app.use(errorHandler);
 
